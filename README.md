@@ -12,6 +12,8 @@ Creo apps con ayuda de la IA y me gusta encontrar por qué algo falla. Vengo de 
 
 App para iPhone de metas y hábitos: cada noche eliges algo importante para mañana y Nubi te lo recuerda. La he creado con Claude Code y Codex, y está [publicada en la App Store](https://apps.apple.com/es/app/habit-goal-tracker-nubi/id6819980275).
 
+**[Ver mi proyecto de QA: plan, 15 casos de prueba y 3 informes de fallos](https://github.com/salvifrndz/nubi-qa)**
+
 ### Dos fallos reales que resolví
 
 | Qué pasaba | Causa | Solución |
