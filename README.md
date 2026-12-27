@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hola, soy Salvador 👋
 
-<!--
-**salvifrndz/salvifrndz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creo apps con ayuda de la IA y me gusta encontrar por qué algo falla. Vengo de Comercio Internacional y me he formado en pruebas de software (QA).
 
-Here are some ideas to get you started:
+*Junior QA Tester based in Málaga, Spain. I built and published my own iOS app using AI tools.*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📱 Mi proyecto: Nubi
+
+App para iPhone de metas y hábitos: cada noche eliges algo importante para mañana y Nubi te lo recuerda. La he creado con Claude Code y Codex. **[Ver en la App Store](https://apps.apple.com/es/app/habit-goal-tracker-nubi/id6819980275)**
+
+### 🐞 Dos fallos reales que resolví
+
+**Las notificaciones no llegaban, aunque los 173 tests salían bien.** La app usaba el sistema de pruebas en lugar del real. Lo encontré y lo corregí.
+
+**En iPad, la compra se completaba pero salía un error.** Revisé el registro de los pagos: el aviso de error llegaba antes que la confirmación. Ahora la app espera unos segundos y lo comprueba antes de mostrar un error.
+
+### 🎓 Certificados
+
+- **[Microsoft Junior QA / Software Tester](https://coursera.org/verify/professional-cert/9L2ZWISOYOHM)** · 6 cursos · diciembre de 2026
+- **[Google AI Essentials](https://coursera.org/verify/specialization/Q1THRTOEAE3R)** · 5 cursos · diciembre de 2026
+
+### 🛠️ Herramientas
+
+**Uso en mis proyectos:** Claude Code, Codex, Xcode, VS Code, Supabase, Firebase, Vercel, RevenueCat
+
+**Estoy practicando:** Jira, Postman, Playwright, SQL
+
+### 📫 Contacto
+
+[LinkedIn](https://www.linkedin.com/in/salvador-m%C3%A1rquez-fern%C3%A1ndez-399818297)
